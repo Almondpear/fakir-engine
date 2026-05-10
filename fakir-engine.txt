@@ -1,0 +1,546 @@
+Auflistung der Ordnerpfade
+Volumeseriennummer : 2EFE-20A8
+C:.
+¦   CMakeLists.txt
+¦   fakir-engine.txt
+¦   mandel.ppm
+¦   scan_WLANs.ps1
+¦   
++---.vscode
+¦       launch.json
+¦       tasks.json
+¦       
++---build
+¦   ¦   ALL_BUILD.vcxproj
+¦   ¦   ALL_BUILD.vcxproj.filters
+¦   ¦   CMakeCache.txt
+¦   ¦   cmake_install.cmake
+¦   ¦   fakir-engine.sln
+¦   ¦   linkerrors.txt
+¦   ¦   ZERO_CHECK.vcxproj
+¦   ¦   ZERO_CHECK.vcxproj.filters
+¦   ¦   
+¦   +---.cmake
+¦   ¦   +---api
+¦   ¦       +---v1
+¦   ¦           +---query
+¦   ¦           ¦   +---client-vscode
+¦   ¦           ¦           query.json
+¦   ¦           ¦           
+¦   ¦           +---reply
+¦   ¦                   cache-v2-8b9f169ea6e7aa3684b3.json
+¦   ¦                   cmakeFiles-v1-846d1f2a47b2e758a896.json
+¦   ¦                   codemodel-v2-7b9056312436dce0bc87.json
+¦   ¦                   directory-.-Debug-d0094a50bb2071803777.json
+¦   ¦                   directory-.-MinSizeRel-d0094a50bb2071803777.json
+¦   ¦                   directory-.-Release-d0094a50bb2071803777.json
+¦   ¦                   directory-.-RelWithDebInfo-d0094a50bb2071803777.json
+¦   ¦                   directory-desktop_app-Debug-ccab35cfcc6279145e16.json
+¦   ¦                   directory-desktop_app-MinSizeRel-ccab35cfcc6279145e16.json
+¦   ¦                   directory-desktop_app-Release-ccab35cfcc6279145e16.json
+¦   ¦                   directory-desktop_app-RelWithDebInfo-ccab35cfcc6279145e16.json
+¦   ¦                   directory-src.fakir-Debug-5a7527777083519b848c.json
+¦   ¦                   directory-src.fakir-MinSizeRel-5a7527777083519b848c.json
+¦   ¦                   directory-src.fakir-Release-5a7527777083519b848c.json
+¦   ¦                   directory-src.fakir-RelWithDebInfo-5a7527777083519b848c.json
+¦   ¦                   directory-src.fakir.audio-Debug-eeb6071bb1e737212ab4.json
+¦   ¦                   directory-src.fakir.audio-MinSizeRel-eeb6071bb1e737212ab4.json
+¦   ¦                   directory-src.fakir.audio-Release-eeb6071bb1e737212ab4.json
+¦   ¦                   directory-src.fakir.audio-RelWithDebInfo-eeb6071bb1e737212ab4.json
+¦   ¦                   directory-src.fakir.core-Debug-531a81bd3e0e7459c63b.json
+¦   ¦                   directory-src.fakir.core-MinSizeRel-531a81bd3e0e7459c63b.json
+¦   ¦                   directory-src.fakir.core-Release-531a81bd3e0e7459c63b.json
+¦   ¦                   directory-src.fakir.core-RelWithDebInfo-531a81bd3e0e7459c63b.json
+¦   ¦                   directory-src.fakir.mandelflight-Debug-603d474d72f93a3b6eba.json
+¦   ¦                   directory-src.fakir.mandelflight-MinSizeRel-603d474d72f93a3b6eba.json
+¦   ¦                   directory-src.fakir.mandelflight-Release-603d474d72f93a3b6eba.json
+¦   ¦                   directory-src.fakir.mandelflight-RelWithDebInfo-603d474d72f93a3b6eba.json
+¦   ¦                   directory-src.fakir.utils-Debug-e0acfe28677f95a3aa95.json
+¦   ¦                   directory-src.fakir.utils-MinSizeRel-e0acfe28677f95a3aa95.json
+¦   ¦                   directory-src.fakir.utils-Release-e0acfe28677f95a3aa95.json
+¦   ¦                   directory-src.fakir.utils-RelWithDebInfo-e0acfe28677f95a3aa95.json
+¦   ¦                   directory-tests-Debug-70e4927a02b591d5c1f8.json
+¦   ¦                   directory-tests-MinSizeRel-70e4927a02b591d5c1f8.json
+¦   ¦                   directory-tests-Release-70e4927a02b591d5c1f8.json
+¦   ¦                   directory-tests-RelWithDebInfo-70e4927a02b591d5c1f8.json
+¦   ¦                   index-2026-05-10T09-32-27-0183.json
+¦   ¦                   target-ALL_BUILD-Debug-41203417f2f5f2d8da1b.json
+¦   ¦                   target-ALL_BUILD-MinSizeRel-41203417f2f5f2d8da1b.json
+¦   ¦                   target-ALL_BUILD-Release-41203417f2f5f2d8da1b.json
+¦   ¦                   target-ALL_BUILD-RelWithDebInfo-41203417f2f5f2d8da1b.json
+¦   ¦                   target-fakir_audio-Debug-49e18949595f9e431c13.json
+¦   ¦                   target-fakir_audio-MinSizeRel-bd5114ea67dca091acda.json
+¦   ¦                   target-fakir_audio-Release-edc2c818044864e9a927.json
+¦   ¦                   target-fakir_audio-RelWithDebInfo-13b56f97e0bbb65a65a4.json
+¦   ¦                   target-fakir_core-Debug-197ac2599d2034b146de.json
+¦   ¦                   target-fakir_core-MinSizeRel-ded1d5a75287b91f9834.json
+¦   ¦                   target-fakir_core-Release-bd8f1bbf6affa7bbbc8f.json
+¦   ¦                   target-fakir_core-RelWithDebInfo-70d3e9e68201993791df.json
+¦   ¦                   target-fakir_desktop-Debug-76a87f8326b21ef29ab4.json
+¦   ¦                   target-fakir_desktop-MinSizeRel-b9a80a927a2c9841fae7.json
+¦   ¦                   target-fakir_desktop-Release-4c31850d82cd00cf0e8f.json
+¦   ¦                   target-fakir_desktop-RelWithDebInfo-6e2173fe2e8c4aa9a663.json
+¦   ¦                   target-fakir_desktop2-Debug-f2bff26a470d78856394.json
+¦   ¦                   target-fakir_desktop2-MinSizeRel-0d31d856d63f2030f79d.json
+¦   ¦                   target-fakir_desktop2-Release-16116e3a08195e7ffb64.json
+¦   ¦                   target-fakir_desktop2-RelWithDebInfo-2e5c1207e989e0180878.json
+¦   ¦                   target-fakir_mandelflight-Debug-9f5f4998389d13a0d7ec.json
+¦   ¦                   target-fakir_mandelflight-MinSizeRel-c6f97bf7c1b84da82e4d.json
+¦   ¦                   target-fakir_mandelflight-Release-99f07c14e626292f9b80.json
+¦   ¦                   target-fakir_mandelflight-RelWithDebInfo-0ef39c32682afacd4350.json
+¦   ¦                   target-fakir_utils-Debug-fd0a4d694fba80893699.json
+¦   ¦                   target-fakir_utils-MinSizeRel-1272cd57287ae8de54d4.json
+¦   ¦                   target-fakir_utils-Release-d5bdaa5cef0609d425aa.json
+¦   ¦                   target-fakir_utils-RelWithDebInfo-abf3299a02f0532be09e.json
+¦   ¦                   target-ZERO_CHECK-Debug-a5cd062e9d27504269db.json
+¦   ¦                   target-ZERO_CHECK-MinSizeRel-a5cd062e9d27504269db.json
+¦   ¦                   target-ZERO_CHECK-Release-a5cd062e9d27504269db.json
+¦   ¦                   target-ZERO_CHECK-RelWithDebInfo-a5cd062e9d27504269db.json
+¦   ¦                   toolchains-v1-541af568e86873e76752.json
+¦   ¦                   
+¦   +---CMakeFiles
+¦   ¦   ¦   cmake.check_cache
+¦   ¦   ¦   CMakeOutput.log
+¦   ¦   ¦   generate.stamp
+¦   ¦   ¦   generate.stamp.depend
+¦   ¦   ¦   generate.stamp.list
+¦   ¦   ¦   TargetDirectories.txt
+¦   ¦   ¦   
+¦   ¦   +---3.22.1
+¦   ¦   ¦   ¦   CMakeCXXCompiler.cmake
+¦   ¦   ¦   ¦   CMakeDetermineCompilerABI_CXX.bin
+¦   ¦   ¦   ¦   CMakeRCCompiler.cmake
+¦   ¦   ¦   ¦   CMakeSystem.cmake
+¦   ¦   ¦   ¦   VCTargetsPath.txt
+¦   ¦   ¦   ¦   VCTargetsPath.vcxproj
+¦   ¦   ¦   ¦   
+¦   ¦   ¦   +---CompilerIdCXX
+¦   ¦   ¦   ¦   ¦   CMakeCXXCompilerId.cpp
+¦   ¦   ¦   ¦   ¦   CompilerIdCXX.exe
+¦   ¦   ¦   ¦   ¦   CompilerIdCXX.vcxproj
+¦   ¦   ¦   ¦   ¦   
+¦   ¦   ¦   ¦   +---Debug
+¦   ¦   ¦   ¦   ¦   ¦   CMakeCXXCompilerId.obj
+¦   ¦   ¦   ¦   ¦   ¦   CompilerIdCXX.exe.recipe
+¦   ¦   ¦   ¦   ¦   ¦   
+¦   ¦   ¦   ¦   ¦   +---CompilerIdCXX.tlog
+¦   ¦   ¦   ¦   ¦           CL.command.1.tlog
+¦   ¦   ¦   ¦   ¦           Cl.items.tlog
+¦   ¦   ¦   ¦   ¦           CL.read.1.tlog
+¦   ¦   ¦   ¦   ¦           CL.write.1.tlog
+¦   ¦   ¦   ¦   ¦           CompilerIdCXX.lastbuildstate
+¦   ¦   ¦   ¦   ¦           link.command.1.tlog
+¦   ¦   ¦   ¦   ¦           link.read.1.tlog
+¦   ¦   ¦   ¦   ¦           link.secondary.1.tlog
+¦   ¦   ¦   ¦   ¦           link.write.1.tlog
+¦   ¦   ¦   ¦   ¦           
+¦   ¦   ¦   ¦   +---tmp
+¦   ¦   ¦   +---VCTargetsPath
+¦   ¦   ¦   ¦   +---x64
+¦   ¦   ¦   ¦       +---Debug
+¦   ¦   ¦   ¦           ¦   VCTargetsPath.recipe
+¦   ¦   ¦   ¦           ¦   
+¦   ¦   ¦   ¦           +---VCTargetsPath.tlog
+¦   ¦   ¦   ¦                   VCTargetsPath.lastbuildstate
+¦   ¦   ¦   ¦                   
+¦   ¦   ¦   +---x64
+¦   ¦   ¦       +---Debug
+¦   ¦   +---3d6f3f865feb0a81871e7bc231c7bed7
+¦   ¦   ¦       generate.stamp.rule
+¦   ¦   ¦       
+¦   ¦   +---CMakeTmp
+¦   ¦   +---FindOpenMP
+¦   ¦           ompver_CXX.bin
+¦   ¦           OpenMPCheckVersion.cpp
+¦   ¦           OpenMPTryFlag.cpp
+¦   ¦           
+¦   +---desktop_app
+¦   ¦   ¦   cmake_install.cmake
+¦   ¦   ¦   fakir_desktop.vcxproj
+¦   ¦   ¦   fakir_desktop.vcxproj.filters
+¦   ¦   ¦   
+¦   ¦   +---CMakeFiles
+¦   ¦   ¦       generate.stamp
+¦   ¦   ¦       generate.stamp.depend
+¦   ¦   ¦       
+¦   ¦   +---Debug
+¦   ¦   ¦       fakir_desktop.exe
+¦   ¦   ¦       fakir_desktop.pdb
+¦   ¦   ¦       glew32.dll
+¦   ¦   ¦       
+¦   ¦   +---fakir_desktop.dir
+¦   ¦       +---Debug
+¦   ¦           ¦   fakir_desktop.exe.recipe
+¦   ¦           ¦   fakir_desktop.ilk
+¦   ¦           ¦   main.obj
+¦   ¦           ¦   vc143.pdb
+¦   ¦           ¦   
+¦   ¦           +---fakir_desktop.tlog
+¦   ¦                   CL.command.1.tlog
+¦   ¦                   Cl.items.tlog
+¦   ¦                   CL.read.1.tlog
+¦   ¦                   CL.write.1.tlog
+¦   ¦                   CustomBuild.command.1.tlog
+¦   ¦                   CustomBuild.read.1.tlog
+¦   ¦                   CustomBuild.write.1.tlog
+¦   ¦                   fakir_desktop.lastbuildstate
+¦   ¦                   link.command.1.tlog
+¦   ¦                   link.read.1.tlog
+¦   ¦                   link.secondary.1.tlog
+¦   ¦                   link.write.1.tlog
+¦   ¦                   
+¦   +---src
+¦   ¦   +---fakir
+¦   ¦       ¦   cmake_install.cmake
+¦   ¦       ¦   
+¦   ¦       +---audio
+¦   ¦       ¦   ¦   cmake_install.cmake
+¦   ¦       ¦   ¦   fakir_audio.vcxproj
+¦   ¦       ¦   ¦   fakir_audio.vcxproj.filters
+¦   ¦       ¦   ¦   
+¦   ¦       ¦   +---CMakeFiles
+¦   ¦       ¦   ¦       generate.stamp
+¦   ¦       ¦   ¦       generate.stamp.depend
+¦   ¦       ¦   ¦       
+¦   ¦       ¦   +---Debug
+¦   ¦       ¦   ¦       fakir_audio.lib
+¦   ¦       ¦   ¦       fakir_audio.pdb
+¦   ¦       ¦   ¦       
+¦   ¦       ¦   +---fakir_audio.dir
+¦   ¦       ¦       +---Debug
+¦   ¦       ¦           ¦   amplitude_operator.obj
+¦   ¦       ¦           ¦   audio_backend_miniaudio.obj
+¦   ¦       ¦           ¦   audio_engine.obj
+¦   ¦       ¦           ¦   audio_operator_graph.obj
+¦   ¦       ¦           ¦   fakir_audio.lib.recipe
+¦   ¦       ¦           ¦   
+¦   ¦       ¦           +---fakir_audio.tlog
+¦   ¦       ¦                   CL.command.1.tlog
+¦   ¦       ¦                   Cl.items.tlog
+¦   ¦       ¦                   CL.read.1.tlog
+¦   ¦       ¦                   CL.write.1.tlog
+¦   ¦       ¦                   CustomBuild.command.1.tlog
+¦   ¦       ¦                   CustomBuild.read.1.tlog
+¦   ¦       ¦                   CustomBuild.write.1.tlog
+¦   ¦       ¦                   fakir_audio.lastbuildstate
+¦   ¦       ¦                   Lib-link.read.1.tlog
+¦   ¦       ¦                   Lib-link.write.1.tlog
+¦   ¦       ¦                   Lib.command.1.tlog
+¦   ¦       ¦                   
+¦   ¦       +---CMakeFiles
+¦   ¦       ¦       generate.stamp
+¦   ¦       ¦       generate.stamp.depend
+¦   ¦       ¦       
+¦   ¦       +---core
+¦   ¦       ¦   ¦   cmake_install.cmake
+¦   ¦       ¦   ¦   fakir_core.vcxproj
+¦   ¦       ¦   ¦   fakir_core.vcxproj.filters
+¦   ¦       ¦   ¦   
+¦   ¦       ¦   +---CMakeFiles
+¦   ¦       ¦   ¦       generate.stamp
+¦   ¦       ¦   ¦       generate.stamp.depend
+¦   ¦       ¦   ¦       
+¦   ¦       ¦   +---Debug
+¦   ¦       ¦   ¦       fakir_core.lib
+¦   ¦       ¦   ¦       fakir_core.pdb
+¦   ¦       ¦   ¦       
+¦   ¦       ¦   +---fakir_core.dir
+¦   ¦       ¦       +---Debug
+¦   ¦       ¦           ¦   engine.obj
+¦   ¦       ¦           ¦   engine_state.obj
+¦   ¦       ¦           ¦   fakir_core.lib.recipe
+¦   ¦       ¦           ¦   
+¦   ¦       ¦           +---fakir_core.tlog
+¦   ¦       ¦                   CL.command.1.tlog
+¦   ¦       ¦                   Cl.items.tlog
+¦   ¦       ¦                   CL.read.1.tlog
+¦   ¦       ¦                   CL.write.1.tlog
+¦   ¦       ¦                   CustomBuild.command.1.tlog
+¦   ¦       ¦                   CustomBuild.read.1.tlog
+¦   ¦       ¦                   CustomBuild.write.1.tlog
+¦   ¦       ¦                   fakir_core.lastbuildstate
+¦   ¦       ¦                   Lib-link.read.1.tlog
+¦   ¦       ¦                   Lib-link.write.1.tlog
+¦   ¦       ¦                   Lib.command.1.tlog
+¦   ¦       ¦                   
+¦   ¦       +---mandelflight
+¦   ¦       ¦   ¦   cmake_install.cmake
+¦   ¦       ¦   ¦   fakir_mandelflight.vcxproj
+¦   ¦       ¦   ¦   fakir_mandelflight.vcxproj.filters
+¦   ¦       ¦   ¦   
+¦   ¦       ¦   +---CMakeFiles
+¦   ¦       ¦   ¦       generate.stamp
+¦   ¦       ¦   ¦       generate.stamp.depend
+¦   ¦       ¦   ¦       
+¦   ¦       ¦   +---Debug
+¦   ¦       ¦   ¦       fakir_mandelflight.lib
+¦   ¦       ¦   ¦       fakir_mandelflight.pdb
+¦   ¦       ¦   ¦       
+¦   ¦       ¦   +---fakir_mandelflight.dir
+¦   ¦       ¦       +---Debug
+¦   ¦       ¦           ¦   fakir_mandelflight.lib.recipe
+¦   ¦       ¦           ¦   flight_camera.obj
+¦   ¦       ¦           ¦   flight_config.obj
+¦   ¦       ¦           ¦   flight_engine.obj
+¦   ¦       ¦           ¦   flight_layer.obj
+¦   ¦       ¦           ¦   flight_math.obj
+¦   ¦       ¦           ¦   flight_renderer.obj
+¦   ¦       ¦           ¦   flight_state.obj
+¦   ¦       ¦           ¦   
+¦   ¦       ¦           +---fakir_ma.E78F5C9F.tlog
+¦   ¦       ¦                   CL.command.1.tlog
+¦   ¦       ¦                   Cl.items.tlog
+¦   ¦       ¦                   CL.read.1.tlog
+¦   ¦       ¦                   CL.write.1.tlog
+¦   ¦       ¦                   CustomBuild.command.1.tlog
+¦   ¦       ¦                   CustomBuild.read.1.tlog
+¦   ¦       ¦                   CustomBuild.write.1.tlog
+¦   ¦       ¦                   fakir_mandelflight.lastbuildstate
+¦   ¦       ¦                   Lib-link.read.1.tlog
+¦   ¦       ¦                   Lib-link.write.1.tlog
+¦   ¦       ¦                   Lib.command.1.tlog
+¦   ¦       ¦                   
+¦   ¦       +---utils
+¦   ¦           ¦   cmake_install.cmake
+¦   ¦           ¦   fakir_utils.vcxproj
+¦   ¦           ¦   fakir_utils.vcxproj.filters
+¦   ¦           ¦   
+¦   ¦           +---CMakeFiles
+¦   ¦           ¦       generate.stamp
+¦   ¦           ¦       generate.stamp.depend
+¦   ¦           ¦       
+¦   ¦           +---Debug
+¦   ¦           ¦       fakir_utils.lib
+¦   ¦           ¦       fakir_utils.pdb
+¦   ¦           ¦       
+¦   ¦           +---fakir_utils.dir
+¦   ¦               +---Debug
+¦   ¦                   ¦   fakir_utils.lib.recipe
+¦   ¦                   ¦   utils.obj
+¦   ¦                   ¦   
+¦   ¦                   +---fakir_utils.tlog
+¦   ¦                           CL.command.1.tlog
+¦   ¦                           Cl.items.tlog
+¦   ¦                           CL.read.1.tlog
+¦   ¦                           CL.write.1.tlog
+¦   ¦                           CustomBuild.command.1.tlog
+¦   ¦                           CustomBuild.read.1.tlog
+¦   ¦                           CustomBuild.write.1.tlog
+¦   ¦                           fakir_utils.lastbuildstate
+¦   ¦                           Lib-link.read.1.tlog
+¦   ¦                           Lib-link.write.1.tlog
+¦   ¦                           Lib.command.1.tlog
+¦   ¦                           
+¦   +---tests
+¦   ¦   ¦   cmake_install.cmake
+¦   ¦   ¦   fakir_desktop2.vcxproj
+¦   ¦   ¦   fakir_desktop2.vcxproj.filters
+¦   ¦   ¦   
+¦   ¦   +---CMakeFiles
+¦   ¦   ¦       generate.stamp
+¦   ¦   ¦       generate.stamp.depend
+¦   ¦   ¦       
+¦   ¦   +---Debug
+¦   ¦   ¦       fakir_desktop2.exe
+¦   ¦   ¦       fakir_desktop2.pdb
+¦   ¦   ¦       glew32.dll
+¦   ¦   ¦       
+¦   ¦   +---fakir_desktop2.dir
+¦   ¦       +---Debug
+¦   ¦           ¦   desktop_app2.obj
+¦   ¦           ¦   fakir_desktop2.exe.recipe
+¦   ¦           ¦   fakir_desktop2.ilk
+¦   ¦           ¦   vc143.pdb
+¦   ¦           ¦   
+¦   ¦           +---fakir_desktop2.tlog
+¦   ¦                   CL.command.1.tlog
+¦   ¦                   Cl.items.tlog
+¦   ¦                   CL.read.1.tlog
+¦   ¦                   CL.write.1.tlog
+¦   ¦                   CustomBuild.command.1.tlog
+¦   ¦                   CustomBuild.read.1.tlog
+¦   ¦                   CustomBuild.write.1.tlog
+¦   ¦                   fakir_desktop2.lastbuildstate
+¦   ¦                   link.command.1.tlog
+¦   ¦                   link.read.1.tlog
+¦   ¦                   link.secondary.1.tlog
+¦   ¦                   link.write.1.tlog
+¦   ¦                   
+¦   +---x64
+¦       +---Debug
+¦           +---ALL_BUILD
+¦           ¦   ¦   ALL_BUILD.recipe
+¦           ¦   ¦   
+¦           ¦   +---ALL_BUILD.tlog
+¦           ¦           ALL_BUILD.lastbuildstate
+¦           ¦           CustomBuild.command.1.tlog
+¦           ¦           CustomBuild.read.1.tlog
+¦           ¦           CustomBuild.write.1.tlog
+¦           ¦           
+¦           +---ZERO_CHECK
+¦               ¦   ZERO_CHECK.recipe
+¦               ¦   
+¦               +---ZERO_CHECK.tlog
+¦                       CustomBuild.command.1.tlog
+¦                       CustomBuild.read.1.tlog
+¦                       CustomBuild.write.1.tlog
+¦                       ZERO_CHECK.lastbuildstate
+¦                       
++---desktop_app
+¦       CMakeLists.txt
+¦       main.cpp
+¦       tests-cmakellists
+¦       
++---external
+¦   +---glew
+¦   ¦   +---bin
+¦   ¦   ¦       glew32.dll
+¦   ¦   ¦       
+¦   ¦   +---include
+¦   ¦   ¦   +---GL
+¦   ¦   ¦           glew.h
+¦   ¦   ¦           wglew.h
+¦   ¦   ¦           
+¦   ¦   +---lib
+¦   ¦           glew32.lib
+¦   ¦           
+¦   +---glfw
+¦   ¦   +---include
+¦   ¦   ¦   +---GLFW
+¦   ¦   ¦           glfw3.h
+¦   ¦   ¦           
+¦   ¦   +---lib
+¦   ¦           glfw3.lib
+¦   ¦           
+¦   +---miniaudio
+¦           miniaudio.h
+¦           
++---fakir-engine
+¦   +---include
+¦   ¦   +---fakir
+¦   ¦       +---audio
+¦   ¦       ¦   ¦   audio_engine.hpp
+¦   ¦       ¦   ¦   audio_frame.hpp
+¦   ¦       ¦   ¦   audio_operator.hpp
+¦   ¦       ¦   ¦   audio_operator_graph.hpp
+¦   ¦       ¦   ¦   audio_semantics.hpp
+¦   ¦       ¦   ¦   audio_state.hpp
+¦   ¦       ¦   ¦   
+¦   ¦       ¦   +---operators
+¦   ¦       ¦           amplitude_operator.hpp
+¦   ¦       ¦           bass_operator.hpp
+¦   ¦       ¦           beat_operator.hpp
+¦   ¦       ¦           energy_operator.hpp
+¦   ¦       ¦           high_operator.hpp
+¦   ¦       ¦           mid_operator.hpp
+¦   ¦       ¦           
+¦   ¦       +---core
+¦   ¦               engine.hpp
+¦   ¦               engine_state.hpp
+¦   ¦               
+¦   +---src
+¦       +---fakir
+¦           +---audio
+¦           ¦   ¦   audio_engine.cpp
+¦           ¦   ¦   audio_operator_graph.cpp
+¦           ¦   ¦   
+¦           ¦   +---operators
+¦           ¦           amplitude_operator.cpp
+¦           ¦           bass_operator.cpp
+¦           ¦           beat_operator.cpp
+¦           ¦           energy_operator.cpp
+¦           ¦           high_operator.cpp
+¦           ¦           mid_operator.cpp
+¦           ¦           
+¦           +---core
+¦                   engine.cpp
+¦                   engine_state.cpp
+¦                   
++---include
+¦   +---fakir
+¦       +---audio
+¦       ¦   ¦   audio_backend_miniaudio.hpp
+¦       ¦   ¦   audio_engine.hpp
+¦       ¦   ¦   audio_frame.hpp
+¦       ¦   ¦   audio_operator.hpp
+¦       ¦   ¦   audio_operator_graph.hpp
+¦       ¦   ¦   audio_semantics.hpp
+¦       ¦   ¦   audio_state.hpp
+¦       ¦   ¦   
+¦       ¦   +---operators
+¦       ¦           amplitude_operator.hpp
+¦       ¦           bass_operator.hpp
+¦       ¦           beat_operator.hpp
+¦       ¦           energy_operator.hpp
+¦       ¦           high_operator.hpp
+¦       ¦           mid_operator.hpp
+¦       ¦           
+¦       +---core
+¦       ¦       engine.hpp
+¦       ¦       engine_state.hpp
+¦       ¦       
+¦       +---mandelflight
+¦       ¦       flight_camera.hpp
+¦       ¦       flight_config.hpp
+¦       ¦       flight_engine.hpp
+¦       ¦       flight_layer.hpp
+¦       ¦       flight_math.hpp
+¦       ¦       flight_renderer.hpp
+¦       ¦       flight_state.hpp
+¦       ¦       
+¦       +---utils
+¦               utils.hpp
+¦               
++---pwsh
+¦       create_mandelflight_structure.ps1
+¦       learn_pwsh.txt
+¦       scan_WLANs.ps1
+¦       
++---src
+¦   +---fakir
+¦       ¦   CMakeLists.txt
+¦       ¦   mandelflight_10.5.zip
+¦       ¦   
+¦       +---audio
+¦       ¦   ¦   audio_backend_miniaudio.cpp
+¦       ¦   ¦   audio_engine.cpp
+¦       ¦   ¦   audio_operator_graph.cpp
+¦       ¦   ¦   CMakeLists.txt
+¦       ¦   ¦   
+¦       ¦   +---operators
+¦       ¦           amplitude_operator.cpp
+¦       ¦           bass_operator.cpp
+¦       ¦           beat_operator.cpp
+¦       ¦           CMakeLists.txt
+¦       ¦           energy_operator.cpp
+¦       ¦           high_operator.cpp
+¦       ¦           mid_operator.cpp
+¦       ¦           
+¦       +---core
+¦       ¦       CMakeLists.txt
+¦       ¦       engine.cpp
+¦       ¦       engine_state.cpp
+¦       ¦       
+¦       +---mandelflight
+¦       ¦       CMakeLists.txt
+¦       ¦       flight_camera.cpp
+¦       ¦       flight_config.cpp
+¦       ¦       flight_engine.cpp
+¦       ¦       flight_layer.cpp
+¦       ¦       flight_math.cpp
+¦       ¦       flight_renderer.cpp
+¦       ¦       flight_state.cpp
+¦       ¦       
+¦       +---utils
+¦               CMakeLists.txt
+¦               utils.cpp
+¦               
++---tests
+        CMakeLists.txt
+        desktop_app.cpp
+        desktop_app2.cpp
+        openMP_test.cpp
+        openMP_test.exe
+        openMP_test.obj
+        test_app.cpp
+        
