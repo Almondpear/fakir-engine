@@ -21,6 +21,7 @@ private:
     FlightState m_state;
     FlightConfig m_cfg;
 
+
     int maxIterForScale(double scale) const;
     FlightLayer computeLayer(int level, double centerX, double centerY,
                               int w, int h);

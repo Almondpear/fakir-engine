@@ -30,8 +30,7 @@ namespace fakir::mandelflight
 
     void FlightEngine::update(const FlightCamera &cam)
     {
-
-        cout << "\n=== FlightEngine::update() ===" << endl;
+        cout << "===> engine.update(cam):" << endl;
         FlightLayer &cur = m_state.current;
         FlightLayer &deep = m_state.deeper;
         FlightLayer &flat = m_state.flatter;
@@ -53,7 +52,13 @@ namespace fakir::mandelflight
         {
             // Erster Frame: aktuellen Layer berechnen
 
-            cout << " -> start current: level=" << level << endl;
+            cout << "   -> start current: level=" << level << endl;
+            cur = computeLayer(level, cam.centerX, cam.centerY, cam.pixelWidth, cam.pixelHeight);
+        }
+
+        if (cam.pixelWidth != m_state.oldCamPixelWidth || cam.pixelHeight != m_state.oldCamPixelHeight)
+        {
+            cout << "   -> resize current: " << cam.pixelWidth << "x" << cam.pixelHeight << endl;
             cur = computeLayer(level, cam.centerX, cam.centerY, cam.pixelWidth, cam.pixelHeight);
         }
 
@@ -67,24 +72,21 @@ namespace fakir::mandelflight
              << "  d=" << d
              << endl;
 
-        cur=computeLayer(level, cam.centerX, cam.centerY, cam.pixelWidth, cam.pixelHeight);
-        return;
-
         // -----------------------------
         // 1. Start deeper
         // -----------------------------
-        if (d < 0 && !deep.valid)
+        if (d < m_cfg.deeperStart && !deep.valid)
         {
-            cout << " -> start deeper: scale=" << deep.scale << endl;
+            cout << "   -> start deeper: scale=" << deep.scale << endl;
             deep = computeLayer(level - 1, cam.centerX, cam.centerY, cam.pixelWidth, cam.pixelHeight);
         }
 
         // -----------------------------
         // 2. Start flatter
         // -----------------------------
-        if (d > 0 && !flat.valid)
+        if (d > m_cfg.flatterStart && !flat.valid)
         {
-            cout << " -> start flatter: scale=" << flat.scale << endl;
+            cout << "   -> start flatter: scale=" << flat.scale << endl;
             flat = computeLayer(level + 1, cam.centerX, cam.centerY, cam.pixelWidth, cam.pixelHeight);
         }
 
@@ -93,7 +95,7 @@ namespace fakir::mandelflight
         // -----------------------------
         if (d <= -1 && deep.valid)
         {
-            cout << " -> PROMOTE DEEPER" << endl;
+            cout << "   -> PROMOTE DEEPER" << endl;
             cur = deep;
             deep.valid = false;
         }
@@ -103,7 +105,7 @@ namespace fakir::mandelflight
         // -----------------------------
         if (d >= 1 && flat.valid)
         {
-            cout << " -> PROMOTE FLATTER" << endl;
+            cout << "   -> PROMOTE FLATTER" << endl;
             cur = flat;
             flat.valid = false;
         }
@@ -112,11 +114,14 @@ namespace fakir::mandelflight
     FlightLayer FlightEngine::computeLayer(int level, double cx, double cy,
                                            int w, int h)
     {
+        m_state.oldCamPixelWidth = w;
+        m_state.oldCamPixelHeight = h;
+        
         double scale = m_cfg.r_deepestE * pow(m_cfg.k, level);
 
         int maxIter = maxIterForScale(scale);
 
-        cout << "\n   computeLayer{ level=" << level
+        cout << "   -> computeLayer{ level=" << level
              << ", cx=" << cx
              << ", cy=" << cy
              << ", scale=" << scale
@@ -128,43 +133,33 @@ namespace fakir::mandelflight
         L.centerX = cx;
         L.centerY = cy;
         L.scale = scale;
-        L.pixelWidth = w;
-        L.pixelHeight = h;
+        L.pixelWidth = w * m_cfg.overscan;
+        L.pixelHeight = h * m_cfg.overscan;
         L.valid = true;
         L.maxIter = maxIter;
 
-        L.iterBuffer.resize(w * h);
-
         // Weltkoordinaten
-        double halfW = 0.5 * scale;
+        double halfW = 0.5 * scale * m_cfg.overscan;
         double halfH = halfW * double(h) / w;
 
         double x0 = cx - halfW;
         double y0 = cy - halfH;
 
-        double dx = 2 * halfW / w;
-        double dy = 2 * halfH / h;
+        double dx = 2 * halfW / L.pixelWidth;
+        double dy = 2 * halfH / L.pixelHeight;
 
-        double minX=1e6;
-        double maxX=-1e6;
-        double minY=1e6;
-        double maxY=-1e6;
+        L.iterBuffer.resize(L.pixelWidth * L.pixelHeight);
 
-        // ------------------------------------------------------------
-        // OpenMP Mandelbrot
-        // ------------------------------------------------------------
-        #pragma omp parallel for schedule(dynamic, 16)
-        for (int py = 0; py < h; ++py)
+// ------------------------------------------------------------
+// OpenMP Mandelbrot
+// ------------------------------------------------------------
+#pragma omp parallel for schedule(dynamic, 16)
+        for (int py = 0; py < L.pixelHeight; ++py)
         {
             double y = y0 + py * dy;
-            minY = min(minY,y);
-            maxY = max(maxY, y);
-            for (int px = 0; px < w; ++px)
+            for (int px = 0; px < L.pixelWidth; ++px)
             {
                 double x = x0 + px * dx;
-                
-                minX = min(minX, x);
-                maxX = max(maxX,x);
 
                 double zx = 0.0;
                 double zy = 0.0;
@@ -178,12 +173,11 @@ namespace fakir::mandelflight
                     zy = zy2;
                     iter++;
                 }
-                L.iterBuffer[py * w + px] = iter; // für Testzwecke: nur Werte über 50 anzeigen
-                // L.iterBuffer[py * w + px] = 255.0*rand() / double(RAND_MAX); // Testweise: Zufallswerte
+                L.iterBuffer[py * L.pixelWidth + px] = iter; // für Testzwecke: nur Werte über 50 anzeigen
+                // 255.0*rand() / double(RAND_MAX); // Testweise: Zufallswerte
             }
         }
 
-        cout << "minmaxX:" << minX << ", " << maxX << "minmaxY:" << minY << ", " << maxY << endl;
         return L;
     }
 

@@ -20,7 +20,7 @@ namespace fakir::mandelflight
     }
 
     template <typename T>
-    void clamp(T&& x, T minVal, T maxVal)
+    void clamp(T& x, T minVal, T maxVal)
     {
         x = (x < minVal) ? minVal : ((x > maxVal) ? maxVal : x);
     }

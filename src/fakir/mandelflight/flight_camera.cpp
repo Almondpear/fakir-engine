@@ -41,7 +41,7 @@ namespace fakir::mandelflight
             double dy = (y - lastY)/double(pixelHeight);
 
             centerX -= dx * scale;
-            centerY += dy * scale;
+            centerY -= dy * scale;
         }
 
         lastX = x;
@@ -57,8 +57,14 @@ namespace fakir::mandelflight
             scale *= factor;
             g_scroll = 0.0;
         }
-        //cout << "camerainput{ cx=" << centerX << ", cy=" << centerY << ", scale=" << scale << "}" << endl;
-        return old_centerX != centerX || old_centerY != centerY || old_scale != scale;
+
+        
+        
+    
+        bool cameraUpdated = old_centerX != centerX || old_centerY != centerY || old_scale != scale;
+        if (cameraUpdated) 
+            cout << "===> cam.handleInput: cx=" << centerX << ", cy=" << centerY << ", scale=" << scale << endl;
+        return cameraUpdated;
     }
 
 } // namespace fakir::mandelflight
